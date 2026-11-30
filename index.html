@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>إذاعة القرآن الكريم — بث مباشر</title>
+    <meta name="description" content="استمع إلى إذاعة القرآن الكريم من القاهرة والسعودية وإذاعات كبار القراء، وشاهد البث المباشر من الحرمين الشريفين." />
+    <meta name="theme-color" content="#08392b" />
+    <meta property="og:title" content="إذاعة القرآن الكريم — بث مباشر" />
+    <meta property="og:description" content="إذاعات القرآن الكريم وإذاعات القراء والبث المباشر من الحرمين في مكان واحد." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_AR" />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:image" content="__SITE_URL__/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="إذاعة القرآن الكريم — بث مباشر" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="__SITE_URL__/og-image.jpg" />
+    <script>
+      // تطبيق الوضع الليلي قبل ما الصفحة تظهر علشان ما يحصلش وميض
+      try {
+        var t = localStorage.getItem('qr:theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <noscript>من فضلك فعّل JavaScript لتشغيل الإذاعة.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "إذاعة القرآن الكريم",
+  "short_name": "إذاعة القرآن",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08392b",
+  "theme_color": "#08392b",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
